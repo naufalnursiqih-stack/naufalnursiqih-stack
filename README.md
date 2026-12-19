@@ -37,7 +37,7 @@
   <img src="https://streak-stats.demolab.com?user=naufalnursiqih-stack&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<h3 align="center">👽 Where to find me 👽</h3>
+<h3 align="center"> Where to find me </h3>
 
 <p align="center">
   <a href="https://github.com/naufalnursiqih-stack"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
