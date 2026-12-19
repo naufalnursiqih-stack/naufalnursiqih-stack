@@ -26,7 +26,7 @@
   </g>
   <g font-family="'Fira Code','Cascadia Code',Consolas,monospace" font-weight="700" fill="#ffffff">
     <text x="60" y="140" font-size="34">Hi Alien!</text>
-    <text x="60" y="186" font-size="30">I'm Naufal from the Earth.</text>
+    <text x="60" y="186" font-size="30">I'm Farez from the Earth.</text>
   </g>
   <rect x="60" y="208" width="3" height="30" fill="#7fb4ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
   <text x="74" y="231" font-family="'Fira Code',Consolas,monospace" font-size="18" fill="#9fb3d9">Full-Stack Web Developer · Laravel · React</text>
