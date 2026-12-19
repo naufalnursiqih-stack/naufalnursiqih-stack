@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Hi Alien! I'm Farez from the Earth." />
+  <img src="./banner-space.svg" width="100%" alt="Hi Alien! I'm Farez from the Earth." />
 </p>
 
 <p align="center">
