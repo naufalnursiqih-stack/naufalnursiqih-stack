@@ -29,12 +29,24 @@
 <h3 align="center">🔥 GitHub Stats 🔥</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naufalnursiqih-stack&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naufalnursiqih-stack&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=naufalnursiqih-stack&theme=github_dark" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=naufalnursiqih-stack&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naufalnursiqih-stack&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&show=reviews,prs_merged" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naufalnursiqih-stack&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=naufalnursiqih-stack&theme=github_dark&utcOffset=8" alt="Productive Time" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=naufalnursiqih-stack&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/naufalnursiqih-stack/naufalnursiqih-stack/output/github-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/naufalnursiqih-stack/naufalnursiqih-stack/output/github-snake.svg" alt="Snake animation" />
+  </picture>
 </p>
 
 <h3 align="center"> Where to find me </h3>
